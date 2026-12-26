@@ -1,7 +1,5 @@
 # NetworkWatch
 
-**Know your connection.**
-
 NetworkWatch is a free, lightweight Windows utility that quietly monitors your internet connection in the background and keeps a local history of network performance. It's designed to help you understand connection instability without keeping a dashboard open or relying on a cloud account.
 
 ## Features
